@@ -38,21 +38,20 @@ print("Solution 1 time : " + str(end - solutionStart))
 solution2Start = time.time()
 
 # Solution 2
-all_points = set()
+all_point = []
 for i in range(len(lines)):
     for j in range(len(lines[i])):
         if lines[i][j] == '#':
-            all_points.add((i,j))
+            all_point.append((i,j))
 
 res = 0
-while len(all_points) > 3:
+all_points = set(all_point)
+for _ in range(len(all_points)):
     ini = all_points.pop()
     for nex in all_points:
         difx = ini[0] - nex[0]
         dify = ini[1] - nex[1]
-        pos1 = (ini[0]+dify, ini[1]-difx)
-        pos2 = (nex[0]+dify, nex[1]-difx)
-        if pos1 in all_points and pos2 in all_points:
+        if (ini[0]+dify, ini[1]-difx) in all_points and (nex[0]+dify, nex[1]-difx) in all_points:
             res += 1
 
 print("Part 2 : ", res)
