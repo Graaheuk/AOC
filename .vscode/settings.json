@@ -1,4 +1,12 @@
 {
-    "python.analysis.autoImportCompletions": true,
-    "python.analysis.typeCheckingMode": "basic"
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "cSpell.words": [
+    "bvroyg",
+    "gbvroy",
+    "oygbvr",
+    "roygbv",
+    "vroygb",
+    "ygbvro"
+  ]
 }

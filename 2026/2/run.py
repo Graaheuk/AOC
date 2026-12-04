@@ -13,17 +13,22 @@ end = time.time()
 print("Time to read the file : " + str(end - start))
 solutionStart = time.time()
 # Solution 1
-dic = dict()
-for line in lines:
-    line = line.strip()
-    if line in dic.keys():
-        dic[line] += 1
-    else:
-        dic[line] = 1
-items = dic.items()
-sorted_items = sorted(items, key=lambda items:items[1], reverse=True)
+line = lines[0].strip()
 
-res = int(sorted_items[0][0]) * int(sorted_items[1][0]) * int(sorted_items[2][0])
+dic_path = dict()
+dic_path['r'] = 'oygbvr'
+dic_path['o'] = 'ygbvro'
+dic_path['y'] = 'gbvroy'
+dic_path['g'] = 'bvroyg'
+dic_path['b'] = 'vroygb'
+dic_path['v'] = 'roygbv'
+
+actual = 'r'
+res = 0
+for next in line:
+    res += 1 + dic_path[actual].find(next)
+    actual = next
+
 print("Part 1 : ", res)
 end = time.time()
 print("Solution 1 time : " + str(end - solutionStart))
@@ -31,7 +36,27 @@ print("Solution 1 time : " + str(end - solutionStart))
 solution2Start = time.time()
 # Solution 2
 
-res = int(sorted_items[-1][0]) * int(sorted_items[-2][0]) * int(sorted_items[-3][0])
+count = dict()
+for c in line:
+    if c in count.keys():
+        count[c] += 1
+    else:
+        count[c] = 1
+
+actual = 'r'
+res = 0
+while count.keys():
+    further = 0
+    for key in count.keys():
+        if further < dic_path[actual].find(key): 
+            further = dic_path[actual].find(key)
+            tmp = key
+    actual = tmp
+    res += 1 + further
+    count[actual] -= 1
+    if count[actual] == 0:
+        count.pop(actual)
+
 print("Part 2 : ", res)
 end = time.time()
 print("Solution 2 time : " + str(end - solution2Start))

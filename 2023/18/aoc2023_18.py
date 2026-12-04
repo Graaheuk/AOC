@@ -80,17 +80,21 @@ for line in lines:
     direction = int(inp[2:7],16)
     boundary += direction
     if inp[7]=='0':
-        actual = (actual[0] + RIGHT[0] * direction, actual[1] + RIGHT[1] * direction)
-        terrain.append(actual)
+        for i in range(direction):
+            actual = (actual[0] + RIGHT[0], actual[1] + RIGHT[1])
+            terrain.append(actual)
     if inp[7]=='1':
-        actual = (actual[0] + DOWN[0] * direction, actual[1] + DOWN[1] * direction)
-        terrain.append(actual)
+        for i in range(direction):
+            actual = (actual[0] + DOWN[0], actual[1] + DOWN[1])
+            terrain.append(actual)
     if inp[7]=='2':
-        actual = (actual[0] + LEFT[0] * direction, actual[1] + LEFT[1] * direction)
-        terrain.append(actual)
+        for i in range(direction):
+            actual = (actual[0] + LEFT[0], actual[1] + LEFT[1])
+            terrain.append(actual)
     if inp[7]=='3':
-        actual = (actual[0] + UP[0] * direction, actual[1] + UP[1] * direction)
-        terrain.append(actual)
+        for i in range(direction):
+            actual = (actual[0] + UP[0], actual[1] + UP[1])
+            terrain.append(actual)
 
 res = int(shoelace(terrain)) + boundary // 2 + 1
 
