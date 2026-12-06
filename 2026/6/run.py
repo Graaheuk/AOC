@@ -141,7 +141,11 @@ for i in range(1, 2*int((len(dic.keys())**.5)//2)):
                             if p not in next.keys():
                                 next[p] = 0
                             next[p] += 1
-                            if len(dic[p]) <= 3 and not done:
+                            c = 0
+                            for tmp in dic[p]:
+                                if tmp in visited:
+                                    c += 1
+                            if c < 3 and not done:
                                 pos[p] = (i,j+1)
                                 actual_tmp = [p]
                                 done = True
