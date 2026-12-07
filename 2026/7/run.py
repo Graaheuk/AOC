@@ -44,16 +44,20 @@ while 'SHOVEL' not in pos.keys():
             if dest in pos.keys():
                 pos[init] = (pos[dest][0] + int(dist[0]), pos[dest][1] + int(dist[1]))
 
-print(pos)
-print(pos['SHOVEL'])
-res = 0
+res = pos['SHOVEL']
 print("Part 1 : ", res)
 end = time.time()
 print("Solution 1 time : " + str(end - solutionStart))
 solution2Start = time.time()
+
 # Solution 2
 
 
+# RGJJQQ is between VHV and HS
+# BCDBRH is between HS and FSWQ
+
+
+res = pos['X']
 print("Part 2 : ", res)
 end = time.time()
 print("Solution 2 time : " + str(end - solution2Start))

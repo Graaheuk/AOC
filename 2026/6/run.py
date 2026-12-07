@@ -29,8 +29,6 @@ for value in dic.items():
     if len(value[1]) == 2:
         corner = value
 
-print(dic)
-
 actual = [corner[0]]
 visited = set()
 visited.add(corner[0])
@@ -123,16 +121,37 @@ for i in range(1, 2*int((len(dic.keys())**.5)//2)+1):
                     pos_coor[(i,j)] = v
                     visited.add(v)
 
+print(pos_id)
+
 print('1 -> ', pos_id['1'])
 print('2 -> ', pos_id['2'])
 print('3 -> ', pos_id['3'])
 
-# TRANSPOSITION, ROTATION, TRANSLATION à faire sur la matrix pour match avec 
+# TRANSPOSITION, ROTATION, TRANSLATION à faire sur la matrix pour match 
 # 1-1675,1361             47,30         ('1', {'1361', '1675', '712', '1519'})    
 # 2-1226,1058,561,856     29,59         ('2', {'1226', '856', '561', '1058'})
 # 3-1488                  56,35         ('3', {'392', '56', '663', '1488'})
 
 # 2026-146,724            13,11
+
+def translate(matrix, dx, dy):
+    res = dict()
+    for k in matrix.keys():
+        res[k] = (matrix[k][0] + dx, matrix[k][1] + dy)
+    return res
+
+def rotate(matrix):
+    max_x = max(x for x, y in matrix.values())
+    return {
+        id: (y, max_x - x)
+        for id, (x, y) in matrix.items()
+    }
+
+def transpose(matrix):
+    return {
+        id: (y, x)
+        for id, (x, y) in matrix.items()
+    }
 
 wanted = dict()
 for i in dic.items():
@@ -146,21 +165,38 @@ for i in dic.items():
 dx = wanted['1'][0] - pos_id['1'][0]
 dy = wanted['1'][1] - pos_id['1'][1]
 
-print('dx=', dx, ', dy=', dy)
+print('dx =', dx, ', dy =', dy)
 
-matrix = []
-for i in range(2*int((len(dic.keys())**.5)//2)+1):
-    line = []
-    for j in range(2*int((len(dic.keys())**.5)//2)+1):
-        line += [0]
-    matrix += [line]
 
-for k in pos_id.items():
-    matrix[k[1][0]][k[1][1]] = k[0]
+rotated = rotate(pos_id)
+print(rotated)
+print(rotated['1'])
 
-print(pos_id)
+translated = translate(pos_id, dx, dy)
+print(translated)
+print(translated['1'])
 
-res = pos_id['2026']
+actual_matrix = pos_id.copy()
+found = False
+for _ in range(2):
+    for _ in range(4):
+        if actual_matrix['1'] != wanted['1'] and actual_matrix['2'] != wanted['2'] and actual_matrix['3'] != wanted['3']:
+            found = True
+            break
+        else:
+            actual_matrix = rotate(actual_matrix)
+            dx = wanted['1'][0] - actual_matrix['1'][0]
+            dy = wanted['1'][1] - actual_matrix['1'][1]
+            actual_matrix = translate(pos_id, dx, dy)
+    if found:
+        break
+    actual_matrix = transpose(actual_matrix)
+    dx = wanted['1'][0] - actual_matrix['1'][0]
+    dy = wanted['1'][1] - actual_matrix['1'][1]
+    actual_matrix = translate(pos_id, dx, dy)
+
+
+res = actual_matrix['2026']
 print("Part 2 : ", res)
 end = time.time()
 print("Solution 2 time : " + str(end - solution2Start))
