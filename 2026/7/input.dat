@@ -1,0 +1,794 @@
+NTQC is +18,-8 from GNMWQN
+FSJPM is +120,-69 from FF
+CGJ is between KPSC and WRCDN
+QFQ is +88,+251 from TG
+TQ is +42,+279 from KWGC
+RTK is between MSPPRQ and BVSPCM
+DBB is -213,+196 from KPVD
+VQFST is +226,-170 from NSGQNF
+QTSSHR is between FJWNB and WQBHP
+TK is -15,+315 from NJC
+BG is at 16936,17634
+NCQKW is between NS and JRBV
+T is between FDB and BCJNPV
+MGRVNC is +182,+266 from BF
+NMV is between BQGB and KPTPQV
+RKPF is +242,-37 from HRBP
+VSVSQ is between DQ and VF
+VRMNS is -235,+130 from FS
+WGR is -337,-74 from CV
+JBM is between HQRWP and WKVS
+BP is +52,+145 from SG
+HRV is -146,+20 from KQQP
+HVGN is between BMH and MPNFP
+NQTMR is -43,-75 from TQQGP
+RMNHJK is at 16646,17244
+RGG is -68,+373 from RHWSR
+KSRBWT is +75,+199 from NTMS
+RKHT is between RNGP and BC
+GRVPD is -178,-229 from MFJ
+NG is between WGMCS and MRQ
+BVJKK is between GRFKHW and WJFC
+NMVSSV is +183,+136 from KF
+BHMD is -90,-56 from NNHHPT
+KGQS is between NM and JD
+FDSQK is between SBGVD and JBN
+SHQWFW is +107,-72 from GWSGPJ
+VPKJ is -273,-204 from SKQP
+V is at 16984,17162
+N is between BSBSV and BCSF
+SMFMHK is between MRN and SGVJGG
+SNSFMD is between PNTBB and PGKJHW
+GSN is -231,-38 from DKWP
+QBSDG is between TQQGP and QWPPGW
+CSRSQH is between RMRVD and BPM
+HVC is between STRPB and WVNTH
+GRFKHW is between SWBM and WQVSJ
+HVJKMD is between DBVJ and DVM
+PMTFSN is -26,-65 from GMMPT
+QNVFB is +389,-23 from HBS
+RDJ is between BWNCS and MSPKSK
+QRPB is at 17394,17022
+HWQC is at 17362,14818
+RC is between PDKJ and JQPJR
+RKSN is between FGH and PWNS
+DJK is between NHFC and CNSJGB
+BQRVDM is +351,-266 from WHH
+RMS is +11,+212 from DJQR
+NWKPTB is -72,-114 from JWPG
+CVGN is at 17345,15303
+WGS is between RWRMVG and CCKS
+SMDVS is between T and MG
+GMJS is between NH and RWRMVG
+SKWQPN is at 17923,15766
+GTTM is -253,+0 from DFBKMB
+GTWH is between WB and CKW
+NMV is between MTDQN and BQGB
+MRN is at 18028,15310
+VMVMNP is between SJCD and WFB
+SHOVEL is +116,+11 from HVGN
+MPNFP is -89,-176 from CFTSJG
+JVHQS is between MFQV and WPTQS
+VQTRC is between FQJWMS and JGKV
+FS is between DBJV and GSNJC
+DCB is between JG and JBKFK
+DDFF is at 17839,15911
+CNJM is +148,+61 from N
+BCJNPV is at 16615,16659
+W is +112,+150 from RDJ
+MJSM is between WKKRPM and BRPJC
+ST is at 16453,13960
+WCFCD is between HFDJBM and MSTH
+KMRM is between TGQQKH and JBKFK
+NBSQQS is +152,+93 from HRFN
+BCQM is between CTGCNP and DVHT
+WJ is between HQQFW and JNS
+QKKKN is between TPN and DV
+VQTRC is -60,-19 from BMFR
+CGJJ is +42,-187 from QR
+VQFST is +226,-170 from DVPPQ
+CHTWQV is at 16228,14175
+HMMQ is between TJFNDN and TRGVNN
+GDJJ is -134,+80 from SNTF
+VJJC is between TF and DHW
+MR is at 17005,16448
+VDN is between NTRH and FFCSSR
+KWV is between CQQFV and MQNMD
+PGTF is between QKKNN and FCVK
+BMRMB is -212,+127 from QW
+HQRWP is between HQK and GMVPNK
+RGJJQQ is between VHV and HS
+GN is between TRMS and QWFD
+NWJNG is +103,-111 from SDQWDJ
+RDWPGQ is between TC and DQKF
+JG is between VW and HKJF
+CR is +83,+267 from HF
+DJQR is between GCDM and PKVJQN
+TB is between RSJRQS and HMS
+CNK is between PSBPHB and SKQP
+SHRPF is between SK and TDW
+GQM is between GHFVPM and HFBCB
+KMRPCH is between PW and NQ
+NRDS is +6,-61 from DNNRFF
+QTSW is at 16685,15352
+FQTJQ is +231,+177 from VBSS
+GPJF is +121,+58 from RB
+CWCBQ is -288,-74 from PPMDF
+KGCBPD is between VQTRC and RVDVV
+CMF is between SKJTD and WWFNHW
+RNRSFD is -21,+111 from NWMR
+MT is between SNTF and BJRG
+HRFN is -279,-32 from WNPWHW
+SCRD is between SCK and GFPFB
+NSGQNF is +188,-82 from JBCF
+VWHG is between GRKCTB and QWDTR
+BQRVDM is between VTMWGF and NVDWQ
+HRBP is at 16993,16337
+TJWVN is -307,-151 from GSNJC
+SJWPN is between GWCT and GQ
+RMRKH is -82,+181 from JVDVCS
+MW is between S and HNB
+FCVK is at 17366,16229
+HPRQ is between THJNCM and TDPRWQ
+PTG is between JSJCJJ and PC
+CNK is +190,-65 from KDT
+GW is between WKVS and SMH
+KFKS is -58,-78 from J
+FRFSWD is +71,-18 from HR
+C is between RQPK and NHP
+D is at 17045,16916
+NSBJJN is +40,+169 from GGSJ
+SJWPN is between KMRPCH and GWCT
+NRDS is +6,-61 from VBSS
+JRPQ is +107,-72 from GWSGPJ
+NG is -51,+44 from NTCJM
+FJ is +171,-244 from TPN
+BBMN is between CRPC and VRGFD
+JSVVN is at 17140,15319
+VVMKV is at 16608,16728
+FPDJM is -212,+127 from QW
+VFJTG is between HQNCN and FQFBDM
+TR is -250,+91 from SFNCJ
+CTQJD is at 16455,16384
+WBBMR is between NWJNG and VTS
+WBPM is at 16246,14010
+KRSPF is -12,-82 from RMRKH
+GBG is +0,-168 from JBJTGS
+CBTCS is between CBP and FHFRGJ
+GN is between SNPWN and VKT
+RSHCQC is -92,+136 from KGQS
+VBCRJ is at 16192,14360
+QTSW is between SSTHW and CJ
+BSHCWB is between QVMJJ and RDFCTN
+MKRWM is -45,-68 from HKWC
+RKSN is between FGH and CRPC
+WKVFRS is between FVGF and RR
+PKVJQN is -70,-206 from VSVGQ
+GQM is between BCQM and KN
+PVSCGK is +13,+14 from HCNK
+PHB is between CGJJ and QBNBQR
+PNCFRW is at 16293,14145
+JHGBDW is +32,+98 from GN
+PWNS is between HMS and RSJRQS
+VS is between FSJPM and BQTWHJ
+SWDV is -293,+121 from DJKFGS
+WWKF is +254,+25 from THJNCM
+DSFNPK is +183,+136 from KF
+FQKNWC is +91,-62 from SBGVD
+QNGTP is at 17570,17799
+BFGBRN is -118,-29 from TFK
+NHNWHJ is -45,-68 from HKWC
+RBDJ is at 17952,15277
+NGNBH is +90,+47 from VM
+HQNCN is -9,+69 from BCKMW
+CGNN is +60,+272 from SGHFDK
+SNK is between BMS and FSJPM
+PWWWH is at 17207,17442
+FNJH is -130,-3 from FMRSTC
+RGG is -68,+373 from WHH
+CFDJC is between BM and VQFST
+KRK is between VBCRJ and PGJQTC
+DBJV is +307,+151 from RKDHMV
+TDVVF is at 16599,16314
+SVNTGJ is between KRJ and VFJTG
+S is -14,+203 from JBNHSW
+NQ is +199,+85 from CJ
+WQR is -88,-327 from VF
+PRCN is +233,-133 from KQTR
+ST is -187,+36 from NSKVDT
+RRNK is -30,-73 from WH
+GFDQ is between BPBBKH and DMNFC
+PKHVWC is between CGBDQ and BQGB
+PHJBSQ is -76,-93 from MFQV
+VRPNMG is -238,+136 from QVHQKC
+SPKFN is at 17378,15970
+GGGPQ is -242,+14 from VWBFK
+GJ is at 17231,16503
+PHB is between NC and DQDRSF
+FHGD is between MFJ and WD
+VVTNF is between WTQC and MJFQJ
+QQB is at 17487,15465
+RCW is at 17753,15440
+JWKKG is +187,-143 from FRHSRS
+PQTQ is at 16855,16576
+SVNTGJ is between RHRRM and KRJ
+NGPW is +187,-143 from FRHSRS
+BSBSV is between W and JW
+QFQ is at 16949,14794
+GHG is -23,-282 from WWSD
+NRRK is between CGB and PQGM
+JWVWGQ is between WVNTH and STRPB
+RSR is at 17460,17147
+GKF is +9,-69 from FQFBDM
+NWMR is between RHC and FKS
+VJJC is between SGKJR and TPPD
+TQKHW is -142,-26 from SSTHW
+KVVPNC is between BHMD and KFKS
+WMWND is +55,-118 from SP
+RHDNK is +65,-70 from MW
+NPGQ is at 16421,15598
+TSHPS is -35,+14 from NW
+BH is -103,-295 from KQ
+VFQWH is +106,-274 from SSQ
+VCWWM is +130,+159 from CBP
+VGRMC is between QGFQBC and HQVG
+RQKCQH is +19,-90 from QGK
+BV is at 17037,16443
+RT is +22,+104 from JGPDN
+HQQFW is between BPSWR and TTGQ
+TKGCM is +50,-102 from KNFFH
+HC is at 16421,16664
+VVF is between NVD and QCV
+MQHRN is between MMS and MRH
+SMFMHK is +209,+43 from MHM
+TVR is between GBG and TJ
+BKCTJ is -32,+147 from QFCF
+QGFQBC is between MJFQJ and QBJD
+VS is between JWKKG and JWVWGQ
+JK is +52,+145 from SG
+JCKB is between PK and WWSD
+QWPPGW is +43,+75 from VN
+TSFR is between CPR and MN
+PPNM is +182,+11 from PRB
+WFWQD is -216,-91 from SPW
+KMPNK is between QTQ and FFCSSR
+MSTH is -59,-4 from JMQ
+SNPWN is between CHPSK and MB
+R is -131,+61 from JNVFQS
+TQD is +156,-79 from CGB
+MQHD is +203,-21 from D
+PRCN is at 17093,15175
+JFD is -60,-272 from NDKM
+GWD is +271,+94 from CBTCS
+SGVJGG is at 17432,15030
+RRVGP is between QSBTN and GC
+WPTQS is +76,+93 from WSBDC
+MBKNR is -37,-199 from BPSWR
+GKK is between MRQ and WGMCS
+PBS is +145,+93 from WS
+GFDQ is between VNHCGS and TWC
+WGRNP is between GJ and JVQMPN
+FG is between TGRBJ and WQR
+HMN is between CPCDNV and DGMJ
+WJJP is between QWFD and TRMS
+MHM is between RHC and FKS
+KQ is between NF and WVNFT
+SPWBK is at 17926,15333
+CR is +83,+267 from NG
+DG is -225,-67 from QHKC
+RRVGP is between HWBHN and WNKFHJ
+HH is -32,-8 from KKDN
+JMDM is between QHVW and HVQ
+CWFG is between NHJ and RKHM
+WBBMR is between RT and FSMT
+GPCSHF is -93,-12 from FC
+DWNP is +45,+98 from VR
+NBW is at 17025,16424
+VRMNS is +126,+189 from GTWH
+PJ is +184,+172 from GSNJC
+KQWK is -86,-94 from KNFFH
+HMN is at 16147,13508
+DVPPQ is -172,+231 from NN
+PNKVF is at 17300,15231
+RC is +280,+121 from JTJDHQ
+DFBKMB is between DTHKT and MGRVNC
+VNPHPP is +188,-2 from VDWW
+PPBCWC is between BCKMW and GKF
+VTJW is +273,+172 from NK
+CTG is -45,+43 from RGGPB
+HQRD is at 17168,17037
+FJRGVD is between PV and CBJVVW
+QPJ is between QGBSDR and WC
+HH is between QRPSJ and QGHS
+HQQFW is at 17599,15239
+VSD is at 16100,13826
+NTMS is -216,-91 from SPW
+TQSG is -275,+90 from VHV
+KSH is between VK and VSVGQ
+WBPM is -172,+231 from NN
+TVKBPT is at 16891,14676
+BMFR is between HQNSW and RMWJHR
+VSNG is between CNBDV and TFGFFR
+PDKJ is -62,+157 from FVGF
+H is at 17023,16238
+SCK is at 16675,15380
+SSTHW is -199,-85 from PW
+BFGBRN is between KDDJBT and GK
+CHTWQV is between KKRBVJ and GMMTWM
+SHQWFW is +71,-72 from QJFPT
+VDN is between FWWNKJ and KQVQGP
+CCB is at 17356,15368
+JDRC is between MMS and MRH
+PGJQTC is at 15984,13976
+DDRJG is -251,-158 from RM
+PGG is between WNDB and KK
+DSSHD is between KMMHW and FD
+CWCBQ is -288,-74 from CJS
+HVJKMD is between GPJF and P
+TQ is +309,-117 from GDTR
+BWNCS is at 16011,16164
+RWCSRS is +171,+108 from BRPJC
+SFGQHS is -242,+14 from VWBFK
+QVMHVM is -118,-148 from G
+NPPBDF is between PV and CBJVVW
+VSVSQ is between CP and HKM
+JCKB is between PK and GRKCTB
+NC is at 17836,15138
+DC is between VTMWGF and NVDWQ
+VWHG is between CGJ and QWDTR
+FJMS is +93,+98 from QQB
+MVJCFT is between NWKW and QGK
+VTR is between JBM and WKV
+JRPQ is at 16568,14688
+TT is between K and CMF
+TDMNGM is between JMDM and JSKQ
+RVDVV is +250,-91 from VC
+HQH is at 17490,15806
+RS is between FQJWMS and JGKV
+RNGP is -187,+6 from SMDVS
+NNVG is between VGBPJ and SWFQQ
+BVSPCM is +389,-23 from HBS
+KV is between TDSQ and RRPSD
+BTCM is between TRGVNN and HWQC
+FWWNKJ is at 18087,14701
+GSN is between HHCFQB and MSPPRQ
+TJ is between VFG and RDCDWV
+PMQHS is +8,-295 from RGGPB
+TKD is +97,+113 from GMC
+DJKFGS is +176,-71 from WDHK
+JSKQ is between CCB and QJNTGB
+RRPSD is +47,+78 from FPDJM
+RRNQH is +5,+134 from RHRRM
+G is -20,+316 from VSDWF
+WNKFHJ is between SVB and TWHDW
+KRK is -251,-88 from TJGBWB
+BCSF is between WRMMSG and JMBHPD
+BCDBRH is +171,+108 from BRPJC
+DDWFJ is between WRCDN and KPSC
+BT is at 16609,13138
+QKKNN is at 17250,16387
+CQQFV is +176,-71 from WDHK
+VFG is between KVVPNC and SGKHT
+HFBCB is between WNKFHJ and HWBHN
+FD is at 16700,16658
+HPRQ is between TDPRWQ and VSNG
+QSBTN is -127,-149 from NPKWKW
+RRNQH is +5,+134 from TKF
+JF is +211,-9 from BSKMBQ
+QKKKN is between GPWKN and FQKNWC
+WKVFRS is -76,+302 from NFFPW
+QTSDG is +127,+149 from GC
+NS is +13,-132 from SDRHHS
+TRNB is +184,-142 from MJGMT
+DDFF is +248,-53 from MJK
+KTM is -320,-370 from PWNS
+BKGJK is between WSBDC and PHJBSQ
+CHFWK is +59,+4 from HFDJBM
+KPJPM is between FP and SKGWBB
+JKCM is between FWV and PP
+VFCFCM is between VWK and RV
+PDBH is +397,-68 from FFFTB
+BQND is between TGNQT and BNRTGW
+SNK is between DWNP and VRM
+KPJPM is at 16321,14388
+DQ is +88,+327 from TGRBJ
+FF is between DVDPHV and M
+GMM is +84,-355 from HVQ
+QSDPG is -137,+21 from NJC
+CD is at 17514,16918
+MQHRN is between PKST and BP
+MRN is between KMJ and KN
+MG is at 17133,16396
+GFP is +52,+235 from VHQNGB
+VW is between JFD and SGHFDK
+JWPG is between BPBBKH and DMNFC
+TCJNW is at 17580,15111
+CDGSS is between JMQ and CHFWK
+DBB is at 16025,13603
+MSC is between WKKRPM and NWQHQ
+HFKD is at 16648,17069
+CCCBT is between WGR and DJ
+NW is at 17395,16936
+TKGCM is +50,-102 from WMJ
+TC is -173,-256 from GCRR
+WWFNHW is +80,-31 from TJNNC
+GHPHC is +32,+261 from QSD
+FFGN is -161,-6 from MR
+MSC is between MBKNR and VRBV
+STMC is -45,-98 from VRM
+B is at 16908,16956
+WW is at 16954,16636
+KPTPQV is between FNJH and PQ
+KMMHW is between FR and RKKJW
+VVTNF is between SMH and BWVNK
+DV is between GDJJ and PDK
+NSQKJ is +205,+84 from VKT
+QGHRTB is +100,+163 from BH
+QHVW is -84,+355 from CHFPC
+SSQ is at 15814,13722
+FHFRGJ is -130,-159 from TBWBB
+NMVSSV is at 16996,14899
+BDMK is at 17863,15205
+WHH is between HBNF and NFFPW
+RCVD is between DVDPHV and M
+BSN is between FJQ and BPF
+MVJCFT is between HK and QGK
+QBJD is between DQKF and MJC
+VSDWF is +193,+33 from WPWBF
+BSHCWB is +393,-4 from SS
+VRBV is at 17791,15279
+PB is between QGBSDR and WC
+HQVG is at 17960,15107
+QPRHSH is at 16095,16484
+RBQ is between QJRR and SPWBK
+CRV is -208,-97 from MT
+NK is between WQVSJ and SWBM
+RJNK is at 16730,13776
+BPF is +6,-27 from WKKRPM
+TCJNW is between QCV and NVD
+JNVFQS is +168,-78 from HQRD
+DBGBHF is at 17408,15095
+NQW is between QTSSHR and BB
+SV is between NSQKJ and JDRJ
+JQM is +71,-18 from HR
+FDB is at 16803,16461
+HK is -76,+302 from NFFPW
+SSBTG is +9,+60 from SRQPW
+SJTNGH is +233,-133 from KQTR
+KM is between BG and VRPNMG
+GVDBTG is between RP and FHBCB
+SRQPW is +95,-53 from RHWSR
+BMW is -48,-102 from GWD
+CSCCN is between PRB and BT
+TC is between GPCSHF and SVB
+KTMM is between RS and DVCGRH
+CVCVPS is between V and QRPB
+CCCBT is between RCVD and SJCD
+JGPP is between RSHCQC and RMJR
+GSQTC is +345,-133 from NBW
+TDW is between WMB and JBN
+BVSPCM is at 17052,15878
+VT is between SKGWBB and FP
+KGKB is between PVSCGK and HGQM
+NSPDJ is at 17155,17049
+GVDBTG is between RP and TNTW
+MCFNDP is between MT and JRPQ
+TGQQKH is +311,+34 from SNSFMD
+PQC is -72,-325 from TT
+QSDPG is between JDRJ and FRFSWD
+RNRSFD is between HGKR and PBN
+JBNT is -262,+84 from NHNWHJ
+BMW is -48,-102 from VTS
+JTJDHQ is at 17105,14930
+GHG is -23,-282 from CWFG
+NBHH is +190,+242 from RMNHJK
+NPGQ is -169,+241 from JF
+VTR is between TF and DHW
+WVNFT is between MP and HSGVVV
+KMPNK is between QTQ and KDDJBT
+NHP is +328,-46 from PQTQ
+WNDB is at 16989,15564
+JNVJ is at 16876,16870
+BM is -78,-69 from QGHS
+MHRWJ is +71,+240 from NMC
+BKCTJ is -32,+147 from MQNMD
+PNCFRW is between RVDVV and SFNCJ
+MBMWFN is +208,-78 from FQKNWC
+NDM is -143,+233 from VVTD
+PVMVHT is +107,-81 from TSFR
+JRVTS is between KCGD and JCTQTN
+CMCCSC is between VW and HF
+JG is at 17482,15006
+KSRBWT is between WB and CKW
+RDCDWV is between JT and JJPKW
+VNPHPP is +188,-2 from PP
+CKGQ is at 16902,14379
+BVJKK is between WJ and WJFC
+CVGN is between PNKVF and HRV
+PKHVWC is at 17666,14511
+SHRPF is between SNK and TDW
+SVGTDN is between SDRHHS and MRMH
+TJNNC is between QNGTP and KP
+HV is between JH and WKV
+WJ is -107,+5 from CFGDDQ
+RRNK is between NBJW and RJ
+NWQHQ is -6,+27 from FJQ
+CDNV is +412,-26 from TDMNGM
+QFCF is between VN and NQTMR
+DTHKT is at 17901,17563
+SP is between KPTPQV and BGSKRH
+GMVPNK is between DJQR and VRGFD
+FFFTB is -42,-21 from MTDQN
+NTRH is at 17953,15148
+QFQ is between KV and PRC
+DGMJ is +89,-148 from DVHT
+SWDV is at 16170,15642
+WJJP is at 17030,14932
+DSHW is between DMNDJF and TQCVBT
+SGKHT is between NR and DTF
+FHGD is between WVTHR and WD
+NSBJJN is +40,+169 from BKGJK
+KQWK is -86,-94 from KCRR
+VDTR is between NJKQS and GBBM
+JVQMPN is between VP and NSPDJ
+HSGVVV is at 17060,16918
+WMJ is +31,+226 from BGMWK
+RGJJQQ is -82,+181 from JVDVCS
+CRC is +101,-196 from GGSJ
+QTKMV is at 16232,16082
+SCRD is between SFFS and GFPFB
+JNQT is between CCCFCG and GVKGH
+HSVRF is -115,+36 from DNF
+KKRBVJ is at 16280,13986
+DJK is -60,-109 from TKF
+QRPSJ is +78,+69 from RWSTHF
+VDWW is at 17130,15123
+PPMDF is -7,+35 from BFDS
+TJFNDN is between DNF and JJJ
+RR is +62,-157 from JQPJR
+WGRJ is -59,+160 from GHPHC
+FMWQR is between KPQRR and MBQ
+MBQ is between DVM and DBVJ
+DDRJG is between NBHGS and NJ
+FMWQR is between VGBPJ and KPQRR
+VPKJ is at 16576,14280
+GNMWQN is between CNBDV and TFGFFR
+CSCCN is at 16533,13387
+WRMMSG is between PR and HFKD
+DSHW is -143,-21 from PPNM
+GMC is +110,+203 from VVF
+DVKF is between CWVNRP and SFGQHS
+WS is between DNP and DJTND
+QSD is at 18070,17098
+CSRSQH is between DKQCK and BPM
+MBH is between QJFPT and BQ
+JMBHPD is at 16745,17128
+VK is +70,+206 from GCDM
+GMJS is between NH and GMMTWM
+RRN is between RWSTHF and BM
+JQM is between VNHCGS and TWC
+NWKPTB is -72,-114 from GQ
+RMJR is between KM and RHDNK
+TK is -15,+315 from TN
+WSHW is +337,+74 from DJ
+PVMVHT is between QPJ and BBMN
+CNSJGB is between MNV and HQT
+DMHV is -91,+276 from RMRKH
+CTGCNP is -89,+148 from CPCDNV
+JVHQS is +7,-144 from FJMS
+SMH is at 18087,15666
+RMRVD is between TFK and GMMPT
+BCDBRH is between HS and FSWQ
+JDRC is +316,-148 from SGSND
+BMRMB is at 16574,15214
+SH is -20,+91 from TFFTVC
+BC is between HC and QPRHSH
+RGG is between NRDS and VWFNK
+HR is +201,-45 from QDVTMN
+VHQNGB is +17,+79 from MBH
+TRP is -146,+20 from KQQP
+QQPC is at 17114,17202
+K is at 17741,17196
+RHTWFW is +90,+47 from VM
+HV is between JH and SV
+KMQFT is -325,+69 from CRC
+HNB is at 17308,17666
+VT is +41,-256 from SK
+QR is between WBPDW and RBDJ
+KGKB is between KQBCP and WWWG
+SQSP is -178,-148 from RFJ
+TRNB is -217,+15 from NDJHN
+FPHJC is between WKMRPP and QNVFB
+VN is -145,+135 from RJBJH
+JKCM is between JSVVN and KCRR
+HQK is between FDSQK and GDTR
+RNRSFD is -60,-19 from BMFR
+PMQHS is +8,-295 from JDRC
+JD is between DWSB and TM
+BB is -7,+35 from BFDS
+GMWD is -8,-348 from DSFNPK
+GGGPQ is -107,+5 from CFGDDQ
+KSH is +240,-398 from PPBCWC
+HQNSW is between PKHVWC and CC
+JBJTGS is between R and KBGSR
+CFWT is -239,-221 from HQRWP
+KQVQGP is at 17575,15389
+PGKJHW is between VCWWM and TBWBB
+DBGBHF is +82,+98 from VPFC
+GWQMW is between F and RKHT
+GBBM is between FMRSTC and CGGTG
+QKM is between NNJ and PC
+TB is -217,+15 from NDJHN
+NDPQT is -121,-58 from P
+NSKVDT is +235,-187 from FK
+NKCH is -161,+47 from KSRBWT
+FSWQ is -30,+119 from CM
+PKST is -12,+225 from WWKF
+JKRWNS is at 17132,14787
+KMQFT is between GKK and TN
+X is +432,-120 from RWCSRS
+GHFVPM is at 15953,13841
+JK is -178,-148 from RFJ
+WKVS is -32,-8 from KKDN
+VFCFCM is between RV and HQNSW
+JRVTS is between WSHW and CV
+RFC is between NGWRC and QBNBQR
+TDSQ is between JCTQTN and KCGD
+VQNGT is +235,-187 from FK
+JBN is -91,+62 from GPWKN
+NNVG is between QBHSDP and SWFQQ
+VGRMC is between WWWG and KQBCP
+NHFC is at 16627,14956
+VP is between PGTF and CD
+DMHV is -91,+276 from FSMT
+RKKJW is at 16611,16690
+VS is between JGQDGP and SHQWFW
+WNPWHW is at 16966,17211
+KPBTM is at 17828,15556
+JSJCJJ is +113,+170 from MSHV
+CMR is between FRHDNT and PMFHFB
+RKHM is between NBHGS and NJ
+WQR is +233,-106 from PJM
+DTF is between RKPF and H
+MP is at 16970,17096
+NNJ is between GF and CFCFBH
+PTG is +188,-82 from JBCF
+KWGC is between GMWD and DC
+KBGSR is between GSQTC and DG
+WQBHP is between CP and SPKFN
+PGG is between WFFMG and KK
+CFTSJG is between TVR and CCCD
+TQSG is between NDPQT and RB
+TTGQ is between NTC and RQPB
+SKWQPN is -16,+246 from GK
+TM is +120,-148 from SH
+DVKF is between MQVH and CWVNRP
+WGS is between PNTBB and CCKS
+RM is -135,-16 from JGPDN
+HFJT is -239,-63 from PB
+RQPK is between PQC and WGRNP
+WVTHR is between STMC and VR
+VMVMNP is between WFB and KWV
+NSNG is +18,-121 from SJTNGH
+DVCGRH is between HJT and HCNK
+QKM is between CPR and MN
+NM is +184,+61 from QGHRTB
+MRMH is -13,+132 from JRBV
+JJPKW is between CVCVPS and QVMHVM
+JP is between JGPP and CNJM
+GT is between NBJW and RJ
+JJJ is +115,-36 from HRKMMR
+KQTR is between JHSH and CRPC
+GRVPD is -178,-229 from NTQC
+WTQC is at 17860,15779
+NPPBDF is between CHPSK and MB
+MSPKSK is at 16637,16340
+HQH is between BWVNK and MJK
+JNQT is -99,-147 from NQW
+SKJTD is at 17443,16812
+KTMM is between DKQCK and BQTWHJ
+FQFJ is between PKST and TSFR
+DWSB is between HM and NBSQQS
+CGGTG is +130,+3 from PQ
+QHKC is at 17729,16592
+RCW is between HSVRF and HRKMMR
+WN is -387,-82 from WGRJ
+CRV is -208,-97 from TNTW
+SVGTDN is at 17286,15561
+JKRWNS is between MJC and DQKF
+JBNHSW is between B and JNVJ
+RJNK is between CFCFBH and GF
+PQGM is -156,+79 from FQVQF
+MHRWJ is +71,+240 from WFWQD
+RRN is +190,-65 from KDT
+PDBH is +397,-68 from CCCFCG
+SGH is between BNRTGW and TGNQT
+VDTR is between KPBTM and NJKQS
+HSSF is at 16476,16728
+QBSDG is at 16282,15588
+BQND is +54,-171 from HMMQ
+HJT is -13,-14 from HGQM
+CKGQ is between QVMJJ and RDFCTN
+HGKR is +93,+12 from SVB
+FR is +117,+220 from QTKMV
+WBPDW is at 18174,15127
+HRKMMR is between WTQC and TPS
+TVKBPT is +168,+175 from CDGSS
+NF is +143,-227 from NBHH
+JBNT is -262,+84 from FHBCB
+GCRR is between PMTFSN and TRP
+Q is +167,-113 from PWWWH
+CC is at 17628,14597
+GT is between CHFPC and GMM
+VHQNGB is between DNP and DJTND
+NMC is at 16212,14621
+PBS is -1,+168 from SQSP
+CJS is between RQPB and NTC
+PR is at 16598,16799
+JW is between GWQMW and BV
+QJRR is at 17750,15483
+KV is between SFFS and SP
+VPFC is -117,-232 from DTFD
+SPKFN is between KT and TKD
+CM is between TPPD and SGKJR
+CCCD is -277,+0 from MQHD
+KMRM is between WCFCD and JBKFK
+HFJT is -239,-63 from VQNGT
+FWV is +211,-9 from BSKMBQ
+CG is between Q and WN
+BJRG is +134,-80 from PDK
+FQTJQ is between NDM and NHJ
+BMH is between JP and C
+VTJW is between HVC and GVKGH
+HM is between QQPC and TSHPS
+VPFC is between FC and HGKR
+J is between FFGN and VVMKV
+RFVH is -114,+294 from RSR
+PSBPHB is between TJWVN and RKDHMV
+FG is -205,+152 from SGH
+NNHHPT is at 16954,16955
+SRQPW is between TQD and FQVQF
+RFC is between CPPBMQ and NGWRC
+HRVDV is -11,-29 from GMH
+GMH is +184,-142 from MJGMT
+BF is at 17073,17033
+DDWFJ is between HHCFQB and MSPPRQ
+NGNBH is +62,+14 from RBQ
+GSN is -251,-88 from TJGBWB
+QVHQKC is at 17334,17172
+DQDRSF is at 17662,15312
+FPHJC is between QJNTGB and WKMRPP
+HF is between NDKM and CGNN
+JT is between DSSHD and RFVH
+VSD is between QTSDG and NPKWKW
+HRVDV is between TQCVBT and DMNDJF
+DNNRFF is -97,+6 from SSQ
+BTCM is at 17669,14967
+NR is between CTQJD and TDVVF
+PVDB is between HQT and MNV
+TKD is +97,+113 from CDNV
+BQ is between TR and VC
+KP is between CG and GTTM
+BGMWK is +103,-111 from SDQWDJ
+DBB is -18,+11 from MSHV
+KN is -143,+233 from VVTD
+FJ is -30,-73 from WH
+CMR is -165,+133 from BDMK
+BSN is at 17745,14989
+F is +26,-223 from HSSF
+NDP is +2,-272 from CCB
+PVDB is +88,+251 from TG
+MKRWM is between VWK and NWKW
+HKM is -142,+111 from NSDMT
+HKJF is at 17549,15064
+WMWND is +55,-118 from WFFMG
+QBHSDP is between MQVH and RGGPB
+NRRK is +393,-4 from SS
+RHTWFW is -142,+111 from NSDMT
+TFFTVC is at 17014,17391
+SGQVD is at 16726,16470
+WPWBF is between SGQVD and WW
+NSNG is +18,-121 from FJRGVD
+FJWNB is between PMFHFB and FRHDNT
+SFGQHS is between PTFDM and RKHM
+NGPW is between NCQKW and CPPBMQ
