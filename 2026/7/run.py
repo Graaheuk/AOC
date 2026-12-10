@@ -55,9 +55,39 @@ solution2Start = time.time()
 
 # RGJJQQ is between VHV and HS
 # BCDBRH is between HS and FSWQ
+ite = 0
+old_len = -1
+while old_len != len(pos.keys()):
+    old_len = len(pos.keys())
+    ite += 1
+    print(ite)
+    for line in lines:
+        if ' is between ' in line:
+            l = line.strip().split(' is between ')
+            left,right = l[1].split(' and ')
+            if left in pos.keys() and right in pos.keys():
+                pos[l[0]] = ((pos[left][0]+pos[right][0])//2 , (pos[left][1]+pos[right][1])//2)
+            if left in pos.keys() and l[0] in pos.keys():
+                dx = pos[left][0]-pos[l[0]][0]
+                dy = pos[left][1]-pos[l[0]][1]
+                pos[right] = (pos[l[0]][0]-dx , pos[l[0]][1]-dy)
+            if right in pos.keys() and l[0] in pos.keys():
+                dx = pos[right][0]-pos[l[0]][0]
+                dy = pos[right][1]-pos[l[0]][1]
+                pos[right] = (pos[l[0]][0]-dx , pos[l[0]][1]-dy)
+        elif ' from ' in line:
+            l = line.strip().split(' is ')
+            l1 = l[1].split(' from ')
+            dist = l1[0].split(',')
+            if l1[1] in pos.keys():
+                pos[l[0]] = (pos[l1[1]][0] + int(dist[0]), pos[l1[1]][1] + int(dist[1]))
+            if l[0] in pos.keys():
+                pos[l1[1]] = (pos[l[0]][0] - int(dist[0]), pos[l[0]][1] - int(dist[1]))
 
-
-res = pos['X']
+if 'X' in pos.keys():
+    res = pos['X']
+else:
+    res = 'erf'
 print("Part 2 : ", res)
 end = time.time()
 print("Solution 2 time : " + str(end - solution2Start))
